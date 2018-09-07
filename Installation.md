@@ -1,4 +1,9 @@
 # Installation
+
+# **> WARNING THIS IT OUTDATED! READ THE README.md FILE!**
+***
+
+
 ***NOTE: If your server hosting provider already installed Apache Web server, you can skip to step 6***<br />
 ***NOTE: If your server hosting provider already installed Apache Web server and does not support SSH access. you can just simply upload the master branch to root directory*** <br />
 **1. Install Ubuntu Server 18.04 (https://www.ubuntu.com/download/server)** <br />
