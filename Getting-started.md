@@ -1,4 +1,4 @@
-Before you begin, you will need to install MySQL server, a PHP web server + MySQL and ZIP extensions. You can read more about installing these in the README.md file.
+Before you begin, you will need to install MySQL server, a PHP web server (apache2 reccomended) + MySQL and ZIP extensions. You can read more about installing these in the README.md file.
 
 If you run into any issues during the setup process, we can help you on our [Discord channel](https://discord.gg/EHvj5Ru).
 
