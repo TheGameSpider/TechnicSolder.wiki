@@ -2,7 +2,7 @@ Before you begin, you will need to install MySQL server, a PHP web server + MySQ
 
 If you run into any issues during the setup process, we can help you on our [Discord channel](https://discord.gg/EHvj5Ru).
 
-If you have installed all the dependencies, you can clone Solder from GitHub to your web server directory. It's recommended to set root directory to the `TechnicSolder` directory
+Once you have installed all the dependencies, you can clone Solder from GitHub to your web server directory. It's recommended to set root directory to the `TechnicSolder` directory
 ```
 git clone https://github.com/TheGameSpider/TechnicSolder.git
 ```
