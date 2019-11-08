@@ -8,4 +8,4 @@ If you are migrating from solder.io by Technic v0.8 beta to Solder.cf, you can u
 
 This might take a second or a few minutes, depends on how many mods you have in your old installation.
 
-Now, you can [continue to install a mod loader](https://github.com/TheGameSpider/TechnicSolder/wiki/Installing-forge-(or-other-mod-loader)).
+Now, you can [install a mod loader](https://github.com/TheGameSpider/TechnicSolder/wiki/Installing-forge-(or-other-mod-loader)).
