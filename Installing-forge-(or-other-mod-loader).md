@@ -12,4 +12,4 @@ Before you get started, you need to install Minecraft Forge or other mod loader 
 4. Upload your mod loader. This file has to be named `modpack.jar`
 5. Click Upload
 
-Now you can Create a Modpack Or Create an Instant Modpack
+Now you can [Create a modpack](https://github.com/TheGameSpider/TechnicSolder/wiki/Modpack-creation-(Instant-modpack)) Or [Create an instant modpack](https://github.com/TheGameSpider/TechnicSolder/wiki/Modpack-creation)
