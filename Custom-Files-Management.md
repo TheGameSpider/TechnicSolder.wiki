@@ -1,6 +1,6 @@
-To get to your mod library, select LIBRARIES tab in the side menu (book icon) and lick `Mod Library`
+To get to your files library, select LIBRARIES tab in the side menu (book icon) and lick `Mod Library`
 # Uploading mods:
-To add mods to your library, drag and drop your .jar mod files to the upload box. They will be processed automatically.
+To add files to your library, drag and drop your .zip mod files to the upload box. These files will be extracted to your modpack's root directory. You can use this to upload custom configs and resources.
 ### Possible errors:
 #### Errors (File has not been uploaded):
 * **File is too big!** Your file is bigger than maximum allowed upload size in your server settings.
