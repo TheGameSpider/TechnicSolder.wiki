@@ -1,0 +1,14 @@
+## Steps:
+#### Official Forge versions:
+1. Select `LIBRARIES` tab in the side menu (book icon)
+2. Click `Forge Versions`
+3. Click `Fetch Forge Versions from minecraftforge.net`
+4. In 2-5 seconds, you will see a list of available forge versions. Click `Add to Database` button which is next to forge version you want.
+#### Custom mod loaders:
+1. Select `LIBRARIES` tab in the side menu (book icon)
+2. Click `Forge Versions`
+3. Fill the form in the `Upload custom Forge version` section
+4. Upload your mod loader. This file has to be named `modpack.jar`
+5. Click Upload
+
+Now you can Create a Modpack Or Create an Instant Modpack
