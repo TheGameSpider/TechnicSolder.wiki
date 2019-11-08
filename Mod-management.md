@@ -18,3 +18,5 @@ To add mods to your library, drag and drop your .jar mod files to the upload box
 * **Mod has been saved**
 # Adding remote mods:
 Remote mods are not stored on your server. Use this feature to add mods which you cannot redistribute (ex. [Journey Map](https://journeymap.info/Technic)). This will only provide link to the Technic Launcher where to get this mod. The file must be a `.zip` file which contains a `mods` folder. The `.jar` most be located in this folder.
+# Organizing mods:
+If you click the `Remove` button next to a mod, all the mod's files and versions will be deleted. If you want to edit or delete separate versions of the mod, click the `Edit` button next to the mod. Here you can change mod's name and description, as well as remove, download and edit separate versions of the mod.
