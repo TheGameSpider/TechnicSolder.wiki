@@ -1,3 +1,4 @@
+Before you get started, you need to install Minecraft Forge or other mod loader to Solder.cf.
 ## Steps:
 #### Official Forge versions:
 1. Select `LIBRARIES` tab in the side menu (book icon)
