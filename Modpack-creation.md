@@ -16,3 +16,14 @@ When you are making changes to your modpack, do not edit public build. These cha
 3. Now you can make any changes to his build, remove and add mods or custom files.
 4. When you are done, check the `Public Build` checkbox and click `Save and Refresh`
 5. Now click the back button in the top right corner, or click on your modpack in the side menu and click on the `Set Recommended` button next to your build.
+## Build management:
+#### Copying build:
+You can copy all mods from another build.
+1. Select `MODPACKS` tab in the side menu (boxes icon) and click on your modpack where you want to copy your build.
+2. Go to the `Copy Build` section
+3. Select your source modpack and build
+4. Choose a new name for the copy of the build
+5. Click Copy
+#### Removing build:
+1. Find the build you want to remove and click the `Remove` button which is next to it.
+2. Confirm your action.
