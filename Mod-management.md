@@ -11,9 +11,6 @@ To add mods to your library, drag and drop your .jar mod files to the upload box
 * **File does not contain mod info. Manual configuration required** This file does not contain information about itself. You have to configure it manually.
 #### Alerts (Mod has been uploaded successfully):
 * **There is some information missing in mcmod.info** This file does not contain all the information that can be saved to your databse (ex. missing mod author or website)
-
-***
-
 * **This mod is already in the database**
 * **Mod has been saved**
 # Adding remote mods:
