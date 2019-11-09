@@ -20,6 +20,6 @@ TechnicSolder was originaly developed by Technic using the Laravel Framework. Ho
 5. [Modpack creation (Instant modpack)](https://github.com/TheGameSpider/TechnicSolder/wiki/Modpack-creation-(Instant-modpack))
 6. [Mod management](https://github.com/TheGameSpider/TechnicSolder/wiki/Mod-management)
 7. [Custom Files Management](https://github.com/TheGameSpider/TechnicSolder/wiki/Custom-Files-Management)
-8. [Modpack creation](https://github.com/TheGameSpider/TechnicSolder/wiki/Modpack-creation)
+8. [Modpack creation and management](https://github.com/TheGameSpider/TechnicSolder/wiki/Modpack-creation)
 9. [Clients](https://github.com/TheGameSpider/TechnicSolder/wiki/Clients)
 10. [Users](https://github.com/TheGameSpider/TechnicSolder/wiki/Users)
